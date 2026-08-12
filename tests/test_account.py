@@ -1,9 +1,11 @@
 import os
 import sys
+
 import pytest
 
-# Ensure the package in `src/` is importable during tests
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
+# Ensure the package in src/ is importable during tests
+SRC = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src"))
+sys.path.insert(0, SRC)
 
 from student_account import BankAccount
 
